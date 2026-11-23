@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../../../Downloads/blog-matematico-ACTUALIZADO/blog-matematico/graficador"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Fundamentos Algebra"
+	}
+}
